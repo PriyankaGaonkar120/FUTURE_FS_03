@@ -1,0 +1,22 @@
+[
+  { "id": 1, "name": "Classic Green Crocs", "price": 49.99, "image": "https://tse2.mm.bing.net/th/id/OIP.GDOOsM-AQooxnap-68_tRQHaFP?pid=Api&P=0&h=180" },
+  { "id": 2, "name": "Yellow Sport Crocs", "price": 54.99, "image": "https://www.bfgcdn.com/1500_1500_90/125-0080/crocs-womens-shayna.jpg" },
+  { "id": 3, "name": "Black Comfort Crocs", "price": 59.99, "image": "https://i5.walmartimages.com/asr/7f4aca8b-7066-4074-b2b8-d932178aab37_1.cdd5967b2e929096a36a9405243b139e.jpeg" },
+  { "id": 4, "name": "Ocean Blue Crocs", "price": 52.99, "image": "https://cottonriver.be/media/cache/resolve/img_1800/upload/1/product/CR11016/visual_0.jpeg" },
+  { "id": 5, "name": "Red Fun Crocs", "price": 49.99, "image": "https://cdna.lystit.com/photos/dickssportinggoods/6b597afc/crocsTM-Evergreen-Adult-Original-Classic-Clogs.jpeg" },
+  { "id": 6, "name": "Purple Style Crocs", "price": 55.99, "image": "https://www.superjeans.cz/30824/30824-obrazek-2.jpg" },
+  { "id": 7, "name": "Pink Comfort Crocs", "price": 50.99, "image": "https://i8.amplience.net/i/jpl/jd_402360_a?qlt=92" },
+  { "id": 8, "name": "Orange Sport Crocs", "price": 53.99, "image": "https://sportmodi.hu/content/2021/02/204592-4cc_2.jpg" },
+  { "id": 9, "name": "Teal Crocs", "price": 51.99, "image": "https://m.media-amazon.com/images/I/71eNQAzsoxL._AC_UL1500_.jpg" },
+  { "id": 10, "name": "Navy Blue Crocs", "price": 57.99, "image": "https://www.crocs.in/media/catalog/product/1/0/10001_2y2_alt110.jpeg?auto=webp&format=pjpg&width=1280&height=1600&fit=cover" },
+  { "id": 11, "name": "White Classic Crocs", "price": 48.99, "image": "https://footwearnews.com/wp-content/uploads/2023/06/crocs-heels.jpg" },
+  { "id": 12, "name": "Gray Sport Crocs", "price": 52.99, "image": "https://media.subtypestore.com/products/d0124042-b99f-4cd7-a714-82de21233722/207988-0c4_blk_01.jpg" },
+  { "id": 13, "name": "Lime Green Crocs", "price": 54.99, "image": "https://cdn.media.amplience.net/i/office/4943700000_sd1.jpg?$newhighres$&fmt=auto&qlt=default&fmt.jpeg.interlaced=true" },
+  { "id": 14, "name": "Brown Crocs", "price": 50.99, "image": "https://static.netshoes.com.br/produtos/sandalia-crocs-classic-crush-platform-clog-bone/04/FDT-4428-004/FDT-4428-004_zoom1.jpg?ts=1661334403&ims=1088x" },
+  { "id": 15, "name": "Mint Crocs", "price": 49.99, "image": "https://cdn.media.amplience.net/i/office/4943797114_sd1.jpg?$newhighres$&fmt=auto&qlt=default&fmt.jpeg.interlaced=true" },
+  { "id": 16, "name": "Sky Blue Crocs", "price": 53.99, "image": "https://media.crocs.com/images/t_mkt-jpg-90,f_auto/marketing/121420-CayaUpdate-Secondary2/crocs" },
+  { "id": 17, "name": "Maroon Crocs", "price": 55.99, "image": "https://www.yournextshoes.com/wp-content/uploads/2023/01/Crocs-Classic-Crush-Clog.jpeg" },
+  { "id": 18, "name": "Peach Crocs", "price": 51.99, "image": "https://assetscdn.paytm.com/images/catalog/product/F/FO/FOOCROCS-MEN-BAVIRA58417767A5D015/0..jpeg" },
+  { "id": 19, "name": "Turquoise Crocs", "price": 56.99, "image": "https://shop-eat-surf.com/wp-content/uploads/2019/10/Crocs_rainbow.jpg" },
+  { "id": 20, "name": "Lavender Crocs", "price": 52.99, "image": "https://www.crocs.com/on/demandware.static/-/Sites/default/dw05419f8c/070619NaudicalClog-Hompeage-M.jpg" }
+]

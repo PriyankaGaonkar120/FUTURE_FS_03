@@ -1,0 +1,101 @@
+.aboutContainer {
+  width: auto;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  background: linear-gradient(to right, #1E3A8A, #3B82F6); 
+  color: white; 
+}
+
+.sectionTitle {
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: white; /* Royal Blue */
+}
+
+.paragraph {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+  color: white; /* Slate Gray for secondary text */
+}
+
+.subSection {
+  margin-bottom: 2rem;
+}
+
+.subSection h2 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: white;
+}
+
+.subSection p, 
+.subSection ul {
+  font-size: 1.125rem;
+  color: white;
+  line-height: 1.7;
+}
+
+.subSection ul {
+  list-style: disc inside;
+}
+
+.teamGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.teamCard {
+  background-color: rgb(78, 196, 220);
+  padding: 1rem;
+  text-align: center;
+  border-radius: 1rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  border: 1px solid black;
+  align-items: center;
+}
+
+.teamCard:hover {
+  transform: translateY(1px);
+  box-shadow: 0 10px 20px rgba(9, 237, 240, 0.2);
+  background-color: white;
+  color: black;
+}
+
+.teamCard h3 {
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin-bottom: 0.25rem;
+  color: black;
+}
+
+.teamCard p {
+  font-size: 1rem;
+  color: #0541ba;
+}
+
+.cta {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.cta a {
+  background-color: #1E40AF; /* Royal Blue */
+  color: white;
+  font-weight: 600;
+  padding: 0.75rem 2rem;
+  border-radius: 9999px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  border: 1px solid black;
+}
+
+.cta a:hover {
+  background-color: #4ded95; /* Coral / Orange */
+  transform: scale(1.05);
+}

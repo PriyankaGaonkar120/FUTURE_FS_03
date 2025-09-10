@@ -1,0 +1,66 @@
+.heroSection {
+  position: relative;
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  /* background: linear-gradient(to right, #1E3A8A, #3B82F6);  */
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, #1E3A8A, #3B82F6); 
+}
+
+.content {
+  position: relative;
+  z-index: 10;
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+@media (min-width: 768px) {
+  .title {
+    font-size: 3.75rem; 
+  }
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.4);
+}
+
+@media (min-width: 768px) {
+  .subtitle {
+    font-size: 1.5rem; 
+  }
+}
+
+.button {
+  background-color: #31a7f1; 
+  color: rgb(13, 13, 13);
+  font-weight: 600;
+  padding: 0.75rem 2rem;
+  border-radius: 9999px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+  text-decoration: none;
+  border: 1px solid black;
+}
+
+.button:hover {
+  background-color: #5ef50c; 
+  transform: scale(1.05);
+}

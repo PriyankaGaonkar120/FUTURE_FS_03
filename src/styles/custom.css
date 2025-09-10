@@ -1,0 +1,8 @@
+/* src/styles/custom.css */
+body {
+  background: linear-gradient(to right, #1E3A8A, #3B82F6); 
+}
+
+a {
+  text-decoration: none;
+}
